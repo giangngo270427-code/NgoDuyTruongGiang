@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salehub – Fashion Store</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header sticky-top bg-white">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-xl position-relative">
+      <div class="d-none d-lg-flex align-items-center gap-4 nav-left">
+        <a class="nav-link" href="#">Home</a>
+        <a class="nav-link" href="#">Pages</a>
+        <a class="nav-link" href="#">Women</a>
+        <a class="nav-link" href="#">Men</a>
+        <a class="nav-link" href="#">Blog</a>
+      </div>
+
+      <a class="navbar-brand logo-brand" href="#"><img src="image/logo_350x.png" alt=""></a>
+      <div class="d-none d-lg-flex align-items-center gap-4 nav-right ms-auto">
+        <div class="desktop-inline-search">
+          <button class="desktop-inline-search-btn" type="button" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+          <input type="text" class="desktop-inline-search-input" placeholder="Search" autocomplete="off">
+        </div>
+        <a href="#" class="nav-icon"><i class="bi bi-person"></i> Account</a>
+        <a href="#" class="nav-icon nav-cart">
+          <span class="cart-icon-wrap">
+            <i class="bi bi-bag"></i>
+            <span class="cart-badge">0</span>
+          </span>
+          My Cart
+        </a>
+      </div>
+      <div class="d-flex d-lg-none align-items-center gap-2 mobile-nav-right">
+        <div class="mobile-inline-search">
+          <input type="text" class="mobile-inline-search-input" placeholder="What are you looking for ?" autocomplete="off">
+          <button class="mobile-inline-search-btn" type="button" aria-label="Search">
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
+        <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse" data-bs-target="#mobileNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+ <div class="desktop-search-bar d-none" id="desktopSearchBar">
+    <div class="container-xl">
+      <div class="desktop-search-inner">
+        <i class="bi bi-search desktop-search-icon"></i>
+        <input type="text" class="desktop-search-input" id="desktopSearchInput" placeholder="Search products..." autocomplete="off">
+        <button class="desktop-search-close" id="desktopSearchClose" type="button" aria-label="Close">
+          <i class="bi bi-x-lg"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="collapse" id="mobileNav">
+    <div class="container py-2">
+      <a class="nav-link py-2" href="#">Home</a>
+      <a class="nav-link py-2" href="#">Pages</a>
+      <a class="nav-link py-2" href="#">Women</a>
+      <a class="nav-link py-2" href="#">Men</a>
+      <a class="nav-link py-2" href="#">Blog</a>
+    </div>
+  </div>
+
+</header>
+
+<section class="hero-banner-v2">
+
+    <div class="hero-model-col">
+        <img src="image/slideshow-2_2fab53c9-6055-4722-bdcd-726f1eedc34d_1512x.webp" alt="Model">
+    </div>
+
+    <div class="hero-product-col">
+        <img src="image/slideshow-5_540x.jpg" alt="Jacket">
+    </div>
+    <div class="hero-center-text">
+        <h1 class="hero-title-v2">
+            OVERSIZED DENIM JACKET
+        </h1>
+        <p class="hero-desc-v2">
+            Oversized jacket in washed denim with distressed details. Collar,
+            buttons at front, and dropped shoulders. Chest pockets with flap and
+            button, welt side pockets, and buttons at cuffs
+        </p>
+        <a href="#" class="btn-hero-v2">SHOP NOW</a>
+    </div>
+
+</section>
+
+<div class="hero-below-text d-lg-none">
+    <h2 class="hero-below-title">OVERSIZED DENIM JACKET</h2>
+    <p class="hero-below-desc">Oversized jacket in washed denim with distressed details. Collar, buttons at front, and dropped shoulders. Chest pockets with flap and button, welt side pockets, and buttons at cuffs</p>
+</div>
+
+<section class="section-products py-5">
+  <div class="container-xl">
+    <h2 class="section-title text-center mb-3">FOR HER</h2>
+    <div class="d-flex justify-content-between align-items-center mb-4 section-tabs-row">
+      <div class="d-flex gap-3 category-tabs">
+        <span class="cat-tab active">OUTERWEAR</span>
+        <span class="cat-tab">SWEATERS</span>
+        <span class="cat-tab">JACKETS</span>
+        <span class="cat-tab">TROUSERS</span>
+        <span class="cat-tab">T-SHIRTS</span>
+      </div>
+      <a href="#" class="view-all-link d-none d-lg-block">VIEW ALL COLLECTION →</a>
+    </div>
+    <div class="view-all-mobile d-lg-none text-center mb-3">
+      <a href="#" class="view-all-link" style="display:inline-block;">VIEW ALL COLLECTION</a>
+    </div>
+
+    <div class="row g-3">
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_35559729-bb4f-477a-afbb-d695451b9719_540x.jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Eco Awave organic cotton top</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$29.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_7bb38758-0669-4713-864a-f6723b07f307_540x.jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Embossed knit cardigan</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$18.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_53da1618-42cb-4e03-99df-eed042020709_720x.webp" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Lightweight fitted jumper</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$75.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_4b6df0cc-511d-4f31-8475-08b1346b1921_540x.jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">High turtleneck jumper</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-price">$67.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_d8a840f3-d40e-4d28-8191-715f1a7874e4_720x.jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Basic sweat joggers</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$11.00 <span class="price-old">$29.00</span></p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_f73a583d-2a96-44a3-a9c1-165fc36b3c76_540x (1).jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Basic jumper for women</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$10.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_03acadda-8612-4062-8e97-25a1650c714f_540x - Copy.jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Coat with inverted collar</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$44.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_5c0c329d-da3c-4361-a786-e33ac5ea5498_540x.jpg" alt="product" class="product-img" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Cardigan with pockets</p>
+        <div class="stars">☆☆☆☆☆</div>
+        <p class="product-price">$19.00</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section class="autumn-banner">
+  <video class="autumn-bg-video" autoplay muted loop playsinline>
+    <source src="image/video.mp4" type="video/mp4">
+  </video>
+  <div class="autumn-overlay"></div>
+  <div class="autumn-content text-center text-white">
+    <p class="new-arrivals-label">NEW ARRIVALS</p>
+    <h2 class="autumn-title">Autumn is Coming</h2>
+    <p class="autumn-sub">The 11 Biggest Autumn/Winter 2021 Trends</p>
+    <a href="#" class="btn btn-view-more">VIEW MORE</a>
+  </div>
+</section>
+
+
+<section class="section-products py-5">
+  <div class="container-xl">
+    <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+      <div class="d-flex gap-3 category-tabs">
+        <span class="cat-tab active">OUTERWEAR</span>
+        <span class="cat-tab">SWEATERS</span>
+        <span class="cat-tab">JACKETS</span>
+        <span class="cat-tab">TROUSERS</span>
+        <span class="cat-tab">T-SHIRTS</span>
+      </div>
+      <h2 class="section-title mx-auto">FOR HIM</h2>
+      <a href="#" class="view-all-link">VIEW ALL COLLECTION →</a>
+    </div>
+    
+    <div class="row g-3">
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_fb07f6fc-f4bb-46a9-966d-1a0b66e6960a_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Classic one-breasted jacket</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$21.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_f73a583d-2a96-44a3-a9c1-165fc36b3c76_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Black Denim Jacket</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$85.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_e6fe8d6a-e054-4a68-ae4c-84dfb4f66d48_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">T-shirt with slogan</p>
+        <div class="stars">★★★⯪☆</div>
+        <p class="product-price">$104.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_d0fab98a-800a-4656-ad83-a1ad17efc924_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Blended wool coal</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-price">$14.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_423afc51-89a7-412d-b94e-1905f35af736_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Black Bomber Jacket</p>
+        <div class="stars">★★★⯪☆</div>
+        <p class="product-price">$16.00</p>
+      </div></div>
+    
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_225b9840-5824-4a66-801e-fa5640519db5_540x.jpg " alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Lightweight bomber jacket</p>
+        <div class="stars">★★★★★</div>
+        <p class="product-price">$74.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_96a01a8d-3536-48d8-83ec-6279e0ee6f8e_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;" />
+        <p class="product-name">Transition jacket with hood</p>
+        <div class="stars">★★★★⯪</div>
+        <p class="product-price">$113.00</p>
+      </div></div>
+      
+      <div class="col-6 col-md-3"><div class="product-card">
+        <img src="image/1_34ccf0b4-eca9-4653-9154-f1d88213386f_540x.jpg" alt="product" class="product-img dark" style="width:100%;height:320p;object-fit:cover;display:block;"  />
+        <p class="product-name">Classic shirt with pocket</p>
+        <div class="stars">★★★★☆</div>
+        <p class="product-price">$26.00</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="testimonial-section py-5">
+  <div class="container-xl">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <div class="testimonial-box">
+          <p class="testi-label">WHAT CUSTOMERS SAY ABOUT US</p>
+          <div class="stars-big">★★★★★</div>
+          <p class="testi-text">"Best purchase I've made this winter! The color and knitting are exquisite and it's so comfy! Went from NYC to Miami without ever taking it off. Super cute!!"</p>
+          <p class="testi-author">—Christina M./From Canada</p>
+          <div class="testi-dots mt-3">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="image/tes_1_1080x.png " alt="testimonial" style="width:100%;height:400px;object-fit:cover;border-radius:8px;" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blog-section py-5 bg-white">
+  <div class="container-xl">
+    <h2 class="section-title text-center mb-4">FROM OUR BLOG</h2>
+    <div class="row g-4 align-items-start">
+      <div class="col-md-4">
+        <div class="blog-card-v2">
+          <div class="blog-img-wrap">
+            <img src="image/blog-1_900x.png" alt="blog 1" />
+          </div>
+          <div class="blog-body-v2">
+            <p class="blog-title-v2">5 Sweet Outfit Ideas You'll Wear Well Beyond Valentine's Day</p>
+            <p class="blog-text">Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already know it will be one to remember. Lorem ipsum dolor sit amet…</p>
+            <div class="blog-divider"></div>
+            <div class="blog-meta">
+              <span class="blog-author-v2"><i class="bi bi-person"></i> BY VINOVA THEME</span>
+              <span class="blog-date"><i class="bi bi-calendar3"></i> 03 MAR 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="blog-card-v2">
+          <div class="blog-img-wrap">
+            <img src="image/blog-2_900x.png" alt="blog 2" />
+          </div>
+          <div class="blog-body-v2">
+            <p class="blog-title-v2">How To Be "Good With Money" According To 4 Female Financial Experts</p>
+            <p class="blog-text">Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already know it will be one to remember. Lorem ipsum dolor sit amet…</p>
+            <div class="blog-divider"></div>
+            <div class="blog-meta">
+              <span class="blog-author-v2"><i class="bi bi-person"></i> BY VINOVA THEME</span>
+              <span class="blog-date"><i class="bi bi-calendar3"></i> 03 MAR 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="blog-card-v2">
+          <div class="blog-img-wrap">
+            <img src="image/blog-3_900x.png" alt="blog 3" />
+          </div>
+          <div class="blog-body-v2">
+            <p class="blog-title-v2">This Scandi Influencer's Shoe Collaboration Is The Gift That Keeps On Giving</p>
+            <p class="blog-text">Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we already know it will be one to remember. Lorem ipsum dolor sit amet…</p>
+            <div class="blog-divider"></div>
+            <div class="blog-meta">
+              <span class="blog-author-v2"><i class="bi bi-person"></i> BY VINOVA THEME</span>
+              <span class="blog-date"><i class="bi bi-calendar3"></i> 03 MAR 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="perks-strip py-3 border-top border-bottom">
+  <div class="container-xl">
+    <div class="row g-2 align-items-center">
+      <div class="col-md-4">
+        <div class="perk-item">
+          <i class="bi bi-truck perk-icon"></i>
+          <p class="perk-text mb-0"><strong>Free Shipping</strong> on all US order or order above $99</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="perk-item">
+          <i class="bi bi-headset perk-icon"></i>
+          <p class="perk-text mb-0"><strong>Support 24/7 :</strong> Contact us 24 hours a day, 7 days a week</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="perk-item">
+          <i class="bi bi-arrow-return-left perk-icon"></i>
+          <p class="perk-text mb-0"><strong>30 Days Return :</strong> Simply return it within 30 days for an exchange.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer pt-5 pb-3">
+  <div class="container-xl">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h5 class="footer-heading">About The Store</h5>
+        <p class="footer-text">We are design and product obsessed. Uncompromising in the style, quality and performance of every product we create.</p>
+        <p class="footer-text">This is a demonstration of the Symmetry theme for Shopify. Essentials, Outerwear & Activewear kindly donated by Varley </p>
+      </div>
+      <div class="col-md-4">
+        <h5 class="footer-heading">Customer Support</h5>
+        <ul class="footer-links">
+          <li><a href="#">Customer Service</a></li>
+          <li><a href="#">Shipping and Delivery</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Size Charts</a></li>
+          <li><a href="#">Email Signup</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="footer-heading">Newsletter</h5>
+        <p class="footer-text">Get 15% off your first purchase! Plus, be the first to know about sales, new product launches and exclusive offers!</p>
+        <div class="newsletter-form mt-3">
+          <div class="newsletter-input-wrap">
+            <input type="email" placeholder="Email address" class="newsletter-input" />
+            <button class="newsletter-btn">→</button>
+          </div>
+        </div>
+        <div class="social-icons mt-3">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-pinterest"></i></a>
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <hr class="footer-divider mt-4" />
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+      <p class="footer-links mb-0">© <a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Cookie Preferences</a> &nbsp;|&nbsp; <a href="#">Terms of Use</a> &nbsp;|&nbsp; <a href="#">About us</a> &nbsp;|&nbsp; <a href="#">UK Careers</a> &nbsp;|&nbsp; <a href="#">Contact US</a> &nbsp;|&nbsp;</p>
+    </div>
+    <div class="footer-bottom-row">
+      <p class="footer-copy mb-0">Copyright © 2021 Vinovathemes. All rights reserved.</p>
+      <div class="payment-block">
+        <select class="currency-select">
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="VND">VND</option>
+        </select>
+        <img src="image/paypal_240x.png" alt="Payment methods" class="payment-img" />
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <i class="bi bi-chevron-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  
+  const backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', () => {
+    backToTop.classList.toggle('visible', window.scrollY > 300);
+  });
+  backToTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+
+<script>
+  
+  function setupProductSnap() {
+    if (window.innerWidth >= 992) return;
+    document.querySelectorAll('.section-products .row').forEach(row => {
+      row.addEventListener('scroll', () => {}, { passive: true });
+    });
+  }
+  setupProductSnap();
+  window.addEventListener('resize', setupProductSnap);
+</script>
+</body>
+</html>
